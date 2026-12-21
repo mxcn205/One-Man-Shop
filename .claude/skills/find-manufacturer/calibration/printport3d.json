@@ -1,0 +1,86 @@
+{
+  "source": "Prices read from https://www.printport3d.com/parts on 2026-12-21, PLA Basic, 25 copies, before shipping",
+  "note": "setup_hours was guessed from the cube and flat plate; the other four shapes were predicted before their prices were seen",
+  "shapes": [
+    {
+      "shape": "cube-25",
+      "grams": 6.1,
+      "hours": 0.31,
+      "price_25": 20.48,
+      "saving_25": 5.62
+    },
+    {
+      "shape": "plate-100x60x3",
+      "grams": 14.3,
+      "hours": 0.41,
+      "price_25": 30.46,
+      "saving_25": 7.52
+    },
+    {
+      "shape": "tray-70x50x25",
+      "grams": 20.3,
+      "hours": 0.5,
+      "price_25": 38.54,
+      "saving_25": 9.17
+    },
+    {
+      "shape": "cylinder-20x80",
+      "grams": 9.7,
+      "hours": 0.61,
+      "price_25": 39.6,
+      "saving_25": 11.21
+    },
+    {
+      "shape": "cup-60x70",
+      "grams": 35.6,
+      "hours": 0.89,
+      "price_25": 68.46,
+      "saving_25": 16.36
+    },
+    {
+      "shape": "block-80x60x30",
+      "grams": 42.0,
+      "hours": 0.8,
+      "price_25": 66.26,
+      "saving_25": 14.6
+    }
+  ],
+  "block_6_copies_price": 17.73,
+  "block_material_price_25": {
+    "PLA": 66.26,
+    "PETG": 66.26,
+    "ABS": 76.77,
+    "ASA": 76.77,
+    "TPU": 129.33
+  },
+  "organizer": {
+    "note": "Complex part from make_organizer.py. Predicted $6.08-$6.18 with supports before looking, so $0.16 too high. setup_hours_with_supports was then widened using this one part",
+    "grams": 44.3,
+    "hours": 1.68,
+    "prices": {
+      "1": 5.92,
+      "4": 22.18,
+      "25": 117.33
+    },
+    "x3d_studios_1_copy": "predicted $18.00 delivered, actual $18.00",
+    "x3d_studios_4_copies": "predicted $34.00 delivered, actual $35.00; whole-gram rounding was then added"
+  },
+  "bracket": {
+    "note": "Complex part from make_bracket.py, predicted before looking",
+    "grams": 51.5,
+    "hours": 2.0,
+    "prices": {
+      "1": 7.02,
+      "4": 26.28,
+      "25": 138.94
+    }
+  },
+  "bracket_25_copies_instant_price": {
+    "PLA": 139.04,
+    "PETG": 139.04,
+    "PETG-CF": 151.91,
+    "ABS": 151.91,
+    "TPU": 216.28,
+    "note": "Uses the PLA weight and time for every material; the final price is set inside an order"
+  }
+}

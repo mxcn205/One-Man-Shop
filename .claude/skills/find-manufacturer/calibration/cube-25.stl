@@ -1,0 +1,86 @@
+solid cube-25
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 25.0000 0.0000 0.0000
+vertex 25.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 25.0000 0.0000 25.0000
+vertex 0.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 25.0000 0.0000 0.0000
+vertex 25.0000 25.0000 0.0000
+vertex 25.0000 25.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 25.0000 0.0000 0.0000
+vertex 25.0000 25.0000 25.0000
+vertex 25.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 25.0000 25.0000 0.0000
+vertex 0.0000 25.0000 0.0000
+vertex 0.0000 25.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 25.0000 25.0000 0.0000
+vertex 0.0000 25.0000 25.0000
+vertex 25.0000 25.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 25.0000 0.0000
+vertex 0.0000 0.0000 0.0000
+vertex 0.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 25.0000 0.0000
+vertex 0.0000 0.0000 25.0000
+vertex 0.0000 25.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 25.0000 25.0000 0.0000
+vertex 25.0000 0.0000 0.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 25.0000
+vertex 25.0000 0.0000 25.0000
+vertex 25.0000 25.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 0.0000 25.0000 0.0000
+vertex 25.0000 25.0000 0.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 25.0000
+vertex 25.0000 25.0000 25.0000
+vertex 0.0000 25.0000 25.0000
+endloop
+endfacet
+endsolid cube-25

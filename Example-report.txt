@@ -1,0 +1,23 @@
+ONE MAN SHOP   /   FICTIONAL EXAMPLE   /   2026-12-16
+Offline only. No orders, messages or payments sent. All amounts in USD.
+
+Six-pack delivered $29.99   Fees $3.30   Ads $3.00   Returns reserve $1.50
+Target $10.00   Maximum vendor cost including shipping $12.19
+Home fulfillment $14.55   Contribution $7.64 per pack
+One printer at 360 useful hours/month and 4 hours/pack can make at most 90 packs.
+Vendor cost     Per order     100 orders     300 orders
+$10.00          $12.19        $1,219.00      $3,657.00
+$12.00          $10.19        $1,019.00      $3,057.00
+$15.00          $7.19         $719.00        $2,157.00
+$18.00          $4.19         $419.00        $1,257.00
+$23.00          -$0.81        -$81.00        -$243.00
+
+Order review   /   Estimated contribution before fixed costs, owner time and income taxes
+2 passed | 3 held | 1 skipped
+Passed orders only   Sales $59.98   Vendor spend $22.50   Contribution $21.88
+PASS  DEMO01  Estimated contribution $10.19
+PASS  DEMO02  Estimated contribution $11.69
+HOLD  DEMO03  contribution $6.19 below target
+HOLD  DEMO04  ship date
+SKIP  DEMO05  submitted
+HOLD  DEMO06  sample approval, design rights

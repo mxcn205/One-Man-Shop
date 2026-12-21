@@ -1,0 +1,18 @@
+{
+  "weights": {"cost": 35, "reliability": 25, "quality": 15, "speed": 15, "terms": 10},
+  "parts": {
+    "cost.share_of_limit":     {"share": 1.0, "zero": 1.0,  "hundred": 0.6},
+    "reliability.on_time":     {"share": 0.5, "zero": 90,   "hundred": 99},
+    "reliability.rating":      {"share": 0.3, "zero": 3.5,  "hundred": 4.8},
+    "reliability.years":       {"share": 0.2, "zero": 1,    "hundred": 5},
+    "quality.sample":          {"share": 1.0, "zero": 2,    "hundred": 5},
+    "speed.days":              {"share": 1.0, "zero": 14,   "hundred": 3},
+    "terms.covers_defects":    {"share": 0.6, "zero": 0,    "hundred": 1},
+    "terms.reply_days":        {"share": 0.4, "zero": 4,    "hundred": 1}
+  },
+  "min_reviews": 20,
+  "min_coverage": 0.60,
+  "high_coverage": 0.85,
+  "worth_sampling_score": 50,
+  "stale_days": 30
+}

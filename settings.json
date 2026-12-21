@@ -1,0 +1,18 @@
+{
+  "price": 29.99,
+  "fee_rate": 0.095,
+  "fixed_fee": 0.45,
+  "ads_rate": 0.10,
+  "returns_rate": 0.05,
+  "target": 10,
+  "daily_cap": 100,
+  "grams_per_pack": 120,
+  "filament_per_kg": 20,
+  "minutes_per_pack": 12,
+  "loaded_hourly_rate": 22,
+  "packaging": 0.75,
+  "postage": 6,
+  "power_wear_waste": 1,
+  "hours_per_pack": 4,
+  "available_hours_month": 360
+}

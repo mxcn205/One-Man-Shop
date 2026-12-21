@@ -1,0 +1,42 @@
+{
+  "stale_days": 60,
+  "packing_grams": 100,
+  "label_bands_usd": [
+    {"up_to_grams": 454, "low": 4, "high": 7},
+    {"up_to_grams": 2000, "low": 7, "high": 12}
+  ],
+  "label_source": "https://printie.com/pricing (US label ranges)",
+  "suppliers": {
+    "PrintPort3D": {
+      "checked_on": "2026-12-21", "url": "https://www.printport3d.com/parts",
+      "slice": "each", "per_gram": {"PLA": 0.02, "PETG": 0.02, "PETG-CF": 0.03, "ABS": 0.03, "ASA": 0.03, "TPU": 0.08}, "per_hour": 3.0,
+      "hour_discounts": [[1, 0], [2, 0.10], [5, 0.20], [10, 0.30]],
+      "setup_hours": [0.08, 0.115], "setup_hours_with_supports": [0, 0.115], "weight_factor": 0.985, "instant_price_uses_pla": true, "discount_needs_two_per_plate": true, "order_as": "one-part file with the quantity set", "minimum": 5.0, "shipping": "label"
+    },
+    "Printie": {
+      "checked_on": "2026-12-21", "url": "https://printie.com/pricing",
+      "slice": "together", "per_gram": {"PLA": 0.03}, "per_plate": 5.0, "order_as": "one file with all copies on as few plates as possible", "per_order": 4.0, "shipping": "label"
+    },
+    "X3D Studios": {
+      "checked_on": "2026-12-21", "url": "https://x3dstudios.com/pricing",
+      "slice": "each", "per_gram": {"PLA": 0.12, "PETG": 0.13, "ABS": 0.15, "ASA": 0.15, "TPU": 0.25}, "free_shipping": {"from": 150, "up_to_grams": 2000}, "copy_discounts": [[1, 0], [5, 0.05], [10, 0.10]],
+      "whole_grams": true, "material_weight": {"PETG": 1.018, "ABS": 1.002, "ASA": 1.01}, "slice_as": {"TPU": "TPU generic"}, "part_minimum": 1.0, "round_up_goods": true, "order_as": "one-part file with the quantity set", "small_order_fee": {"below": 25, "fee": 5},
+      "shipping": [{"up_to_grams": 500, "price": 7}, {"up_to_grams": 2000, "price": 10}, {"up_to_grams": 5000, "price": 25}]
+    },
+    "Slant 3D": {
+      "checked_on": "2026-12-21", "url": "https://www.slant3d.com/mcp-server", "formula_worked_out_from_quotes": true,
+      "colors": {"PLA": {"black": 0.05906, "blue": 0.05906, "brown": 0.05906, "clear": 0.05906, "gray": 0.05906, "green": 0.05906, "orange": 0.05906, "pink": 0.05906, "purple": 0.05906, "red": 0.05906, "yellow": 0.05906, "tan": 0.0618, "matte black": 0.0618, "matte blue": 0.0618, "matte muted red": 0.0618, "gold": 0.0688, "light marble": 0.0688, "white": 0.0756}, "PETG": {"black": 0.0618, "orange": 0.0618, "red": 0.0632, "white": 0.0798}, "PETG-CF": {"black": 0.0756}, "OPM": {"black": 0.0966, "red": 0.0756, "yellow": 0.0756}},
+      "each": 1.1378, "supports_each": 2.78, "supports_weight": 1.079,
+      "grams_per_cm3": 0.248, "grams_per_cm2": 0.0794,
+      "order_tiers": [[1, 1.0, 0], [2, 0.9, 0], [101, 0.85, 0.5]], "setup_fee": {"from_units": 100, "fee": 150},
+      "order_as": "one-part file with the quantity set", "shipping": "label"
+    }
+  },
+  "quote_only": {
+    "Print&Ship": "price needs the design file uploaded; no account; shipping from $9.99",
+    "Helios Systems": "price needs the design file uploaded; $15 print minimum plus flat-rate box shipping",
+    "DC Additive Pros": "price needs the design file uploaded; $20 minimum with free shipping; also ships under your brand",
+    "AVDEB": "asks for a human check before pricing",
+    "Shop3D": "price needs an account"
+  }
+}

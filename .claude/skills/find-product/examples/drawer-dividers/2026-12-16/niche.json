@@ -1,0 +1,54 @@
+{
+  "name": "Drawer dividers",
+  "fictional": true,
+  "gates": {
+    "restricted_category": {
+      "status": "clear",
+      "note": "fictional"
+    },
+    "ip_rights": {
+      "status": "clear",
+      "note": "fictional"
+    },
+    "safety": {
+      "status": "clear",
+      "note": "fictional"
+    }
+  },
+  "economics": {
+    "price": 34.99,
+    "landed_unit_cost": 7.5,
+    "fulfillment_per_order": 6.25,
+    "target_contribution": null
+  },
+  "startup": {
+    "samples": 60,
+    "minimum_order": 900,
+    "packaging": 120,
+    "first_shipment": 220,
+    "budget": 2500
+  },
+  "sources": {
+    "ebay_units": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16"
+    },
+    "google_interest": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16"
+    },
+    "economics": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16",
+      "kind": "estimate"
+    },
+    "startup": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16",
+      "kind": "estimate"
+    }
+  },
+  "flags": [
+    "Easy to copy: many near-identical factory listings"
+  ]
+}

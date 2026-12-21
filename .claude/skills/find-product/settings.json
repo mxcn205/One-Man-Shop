@@ -1,0 +1,35 @@
+{
+  "analytics_provider": "none",
+  "fees": {"fee_rate": 0.15, "fixed_fee": 0, "ads_rate": 0.10, "returns_rate": 0.05},
+  "target_contribution": 10,
+  "weights": {
+    "new_shops": 25, "demand": 15, "trend": 15, "competition": 15,
+    "profit": 15, "startup": 10, "seasonality": 5
+  },
+  "parts": {
+    "new_shops.success_rate":     {"share": 0.6, "zero": 0,     "hundred": 0.40},
+    "new_shops.sales_share":      {"share": 0.4, "zero": 0,     "hundred": 0.25},
+    "demand.median_sales":        {"share": 0.6, "zero": 50,    "hundred": 1000,  "log": true},
+    "demand.total_sales":         {"share": 0.4, "zero": 2000,  "hundred": 40000, "log": true},
+    "trend.last_3_months":        {"share": 0.5, "zero": -0.20, "hundred": 0.30},
+    "trend.last_12_months":       {"share": 0.3, "zero": -0.20, "hundred": 0.30},
+    "trend.acceleration":         {"share": 0.2, "zero": -0.20, "hundred": 0.20},
+    "competition.top3_brands":    {"share": 0.4, "zero": 0.70,  "hundred": 0.25},
+    "competition.official_share": {"share": 0.3, "zero": 0.50,  "hundred": 0},
+    "competition.review_barrier": {"share": 0.3, "zero": 2000,  "hundred": 100,   "log": true},
+    "profit.margin":              {"share": 0.7, "zero": 0.10,  "hundred": 0.35},
+    "profit.price_change":        {"share": 0.3, "zero": -0.20, "hundred": 0},
+    "startup.budget_share":       {"share": 1.0, "zero": 1.0,   "hundred": 0.25},
+    "seasonality.peak_share":     {"share": 1.0, "zero": 0.60,  "hundred": 0.25}
+  },
+  "sales_bar": 100,
+  "min_entrants": 10,
+  "min_top_listings": 15,
+  "min_top10_reviews": 8,
+  "small_seller_ratings": 1000,
+  "min_coverage": 0.60,
+  "high_coverage": 0.85,
+  "strong_score": 70,
+  "closer_look_score": 50,
+  "stale_days": 30
+}

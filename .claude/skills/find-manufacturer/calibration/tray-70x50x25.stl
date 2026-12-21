@@ -1,0 +1,198 @@
+solid tray-70x50x25
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 70.0000 0.0000 0.0000
+vertex 70.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 70.0000 0.0000 25.0000
+vertex 0.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 0.0000 0.0000
+vertex 70.0000 50.0000 0.0000
+vertex 70.0000 50.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 0.0000 0.0000
+vertex 70.0000 50.0000 25.0000
+vertex 70.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 50.0000 0.0000
+vertex 0.0000 50.0000 0.0000
+vertex 0.0000 50.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 50.0000 0.0000
+vertex 0.0000 50.0000 25.0000
+vertex 70.0000 50.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 50.0000 0.0000
+vertex 0.0000 0.0000 0.0000
+vertex 0.0000 0.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 50.0000 0.0000
+vertex 0.0000 0.0000 25.0000
+vertex 0.0000 50.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 70.0000 50.0000 0.0000
+vertex 70.0000 0.0000 0.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 0.0000
+vertex 0.0000 50.0000 0.0000
+vertex 70.0000 50.0000 0.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.0000 2.0000 2.0000
+vertex 68.0000 2.0000 25.0000
+vertex 68.0000 2.0000 2.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.0000 2.0000 2.0000
+vertex 2.0000 2.0000 25.0000
+vertex 68.0000 2.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 68.0000 2.0000 2.0000
+vertex 68.0000 48.0000 25.0000
+vertex 68.0000 48.0000 2.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 68.0000 2.0000 2.0000
+vertex 68.0000 2.0000 25.0000
+vertex 68.0000 48.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 68.0000 48.0000 2.0000
+vertex 2.0000 48.0000 25.0000
+vertex 2.0000 48.0000 2.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 68.0000 48.0000 2.0000
+vertex 68.0000 48.0000 25.0000
+vertex 2.0000 48.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.0000 48.0000 2.0000
+vertex 2.0000 2.0000 25.0000
+vertex 2.0000 2.0000 2.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.0000 48.0000 2.0000
+vertex 2.0000 48.0000 25.0000
+vertex 2.0000 2.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.0000 2.0000 2.0000
+vertex 68.0000 2.0000 2.0000
+vertex 68.0000 48.0000 2.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.0000 2.0000 2.0000
+vertex 68.0000 48.0000 2.0000
+vertex 2.0000 48.0000 2.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 25.0000
+vertex 70.0000 0.0000 25.0000
+vertex 68.0000 2.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 0.0000 25.0000
+vertex 68.0000 2.0000 25.0000
+vertex 2.0000 2.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 0.0000 25.0000
+vertex 70.0000 50.0000 25.0000
+vertex 68.0000 48.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 0.0000 25.0000
+vertex 68.0000 48.0000 25.0000
+vertex 68.0000 2.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 50.0000 25.0000
+vertex 0.0000 50.0000 25.0000
+vertex 2.0000 48.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 70.0000 50.0000 25.0000
+vertex 2.0000 48.0000 25.0000
+vertex 68.0000 48.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 50.0000 25.0000
+vertex 0.0000 0.0000 25.0000
+vertex 2.0000 2.0000 25.0000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.0000 50.0000 25.0000
+vertex 2.0000 2.0000 25.0000
+vertex 2.0000 48.0000 25.0000
+endloop
+endfacet
+endsolid tray-70x50x25

@@ -1,0 +1,7 @@
+id,state,sku,packs,sale_usd,delivered_quote_usd,sample_passed,rights_checked,ship_by,vendor_ship_date,quote_valid_through
+DEMO01,paid,STAND6-V1,1,29.99,12.00,yes,yes,2026-12-19,2026-12-18,2026-12-17
+DEMO02,paid,STAND6-V1,1,29.99,10.50,yes,yes,2026-12-20,2026-12-18,2026-12-17
+DEMO03,paid,STAND6-V1,1,29.99,16.00,yes,yes,2026-12-20,2026-12-18,2026-12-17
+DEMO04,paid,STAND6-V1,1,29.99,12.00,yes,yes,2026-12-17,2026-12-18,2026-12-17
+DEMO05,submitted,STAND6-V1,1,29.99,11.00,yes,yes,2026-12-19,2026-12-18,2026-12-17
+DEMO06,paid,STAND6-V1,1,29.99,10.00,no,no,2026-12-19,2026-12-18,2026-12-17

@@ -1,0 +1,82 @@
+{
+  "source": "https://x3dstudios.com/print on 2026-12-21, whole grams per part once slicing finished",
+  "note": "PETG and TPU were predicted correctly on the organizer and cup. ABS and ASA were retuned after those two shapes, so they have no blind test",
+  "bambu_studio_grams": {
+    "bracket": {
+      "PLA": 52.32,
+      "PETG": 50.32,
+      "ABS": 42.97,
+      "ASA": 43.92,
+      "TPU": 53.2
+    },
+    "block-80x60x30": {
+      "PLA": 42.72,
+      "PETG": 41.09,
+      "ABS": 34.18,
+      "ASA": 34.51,
+      "TPU": 42.9
+    },
+    "tray-70x50x25": {
+      "PLA": 20.59,
+      "PETG": 19.8,
+      "ABS": 16.48,
+      "ASA": 16.64,
+      "TPU": 20.67
+    },
+    "organizer": {
+      "PLA": 45.44,
+      "PETG": 43.7,
+      "ABS": 36.86,
+      "ASA": 37.46,
+      "TPU": 45.95
+    },
+    "cup-60x70": {
+      "PLA": 36.12,
+      "PETG": 34.74,
+      "ABS": 28.9,
+      "ASA": 29.18,
+      "TPU": 36.27
+    }
+  },
+  "x3d_grams": {
+    "bracket": {
+      "PLA": 53,
+      "PETG": 52,
+      "ABS": 44,
+      "ASA": 45,
+      "TPU": 54
+    },
+    "block-80x60x30": {
+      "PLA": 43,
+      "PETG": 42,
+      "ABS": 35,
+      "ASA": 36,
+      "TPU": 43
+    },
+    "tray-70x50x25": {
+      "PLA": 21,
+      "PETG": 21,
+      "ABS": 17,
+      "ASA": 17,
+      "TPU": 21
+    },
+    "organizer": {
+      "PLA": 46,
+      "PETG": 45,
+      "ABS": 37,
+      "ASA": 38,
+      "TPU": 46
+    },
+    "cup-60x70": {
+      "PLA": 37,
+      "PETG": 36,
+      "ABS": 29,
+      "ASA": 30,
+      "TPU": 37
+    }
+  },
+  "bracket_4_copies_delivered": {
+    "PLA": 33,
+    "ASA": 34
+  }
+}

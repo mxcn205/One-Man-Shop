@@ -1,0 +1,54 @@
+{
+  "name": "Card stand",
+  "fictional": true,
+  "gates": {
+    "restricted_category": {
+      "status": "clear",
+      "note": "fictional"
+    },
+    "ip_rights": {
+      "status": "clear",
+      "note": "fictional"
+    },
+    "safety": {
+      "status": "clear",
+      "note": "fictional"
+    }
+  },
+  "economics": {
+    "price": 29.99,
+    "landed_unit_cost": 6,
+    "fulfillment_per_order": 6,
+    "target_contribution": null
+  },
+  "startup": {
+    "samples": 40,
+    "minimum_order": 300,
+    "packaging": 60,
+    "first_shipment": 100,
+    "budget": 1000
+  },
+  "sources": {
+    "ebay_units": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16"
+    },
+    "google_interest": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16"
+    },
+    "economics": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16",
+      "kind": "estimate"
+    },
+    "startup": {
+      "source": "fictional example",
+      "checked_on": "2026-12-16",
+      "kind": "estimate"
+    }
+  },
+  "flags": [
+    "Audience can be reached at card shows"
+  ]
+}

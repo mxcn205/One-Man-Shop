@@ -1,0 +1,26 @@
+[
+  {
+    "issue": "sticker-residue",
+    "problem": "Dealers stick price labels on slabs, which leave glue or scratches and annoy buyers.",
+    "idea": "A price ticket holder built into the stand, so nothing touches the slab",
+    "status": "OPEN GAP",
+    "people": 13,
+    "products": 3,
+    "sites": 2,
+    "products_checked": 10,
+    "partly_solved_by": [
+      "3D2Life price card stand",
+      "Removable labels on slab sleeves"
+    ],
+    "complaint_years": [
+      "2002",
+      "2017"
+    ],
+    "links": [
+      "https://boards.cgcgrading.com/topic/423015-what-to-use-to-remove-sticker-residue-from-slab/",
+      "https://forums.collectors.com/discussion/150273/whats-your-opinon-on-dealers-stickers-on-slabs-you-cant-remove",
+      "https://forums.collectors.com/discussion/232032/sticky-stuff-on-slabs",
+      "https://forums.collectors.com/discussion/583217/removing-glue-residue-of-an-old-price-sticker"
+    ]
+  }
+]

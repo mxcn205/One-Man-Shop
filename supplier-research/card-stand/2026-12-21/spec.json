@@ -1,0 +1,14 @@
+{
+  "name": "Card stand",
+  "fictional": false,
+  "units_per_order": 6,
+  "max_delivered_cost": 20.98,
+  "destination": "US customers",
+  "size_material_finish": "CounterStand.stl, 60 x 29.8 x 46 mm, PLA, one colour, about 19 g each if solid",
+  "packaging": "Six stands in one box",
+  "must_be_unbranded": true,
+  "largest_minimum_order": 6,
+  "max_days": null,
+  "expected_orders_per_month": null,
+  "notes": "Limit is the $29.99 price less 15% fee, 10% ads, 5% returns, leaving at least $0.01. Dropshipped per order."
+}

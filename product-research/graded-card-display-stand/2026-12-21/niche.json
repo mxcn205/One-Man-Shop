@@ -1,0 +1,62 @@
+{
+  "name": "Graded card display stand",
+  "fictional": false,
+  "gates": {
+    "restricted_category": {
+      "status": "unknown",
+      "note": "check Amazon approval rules for the category you list in"
+    },
+    "ip_rights": {
+      "status": "unknown",
+      "note": "README says no design clearance yet; check stand patents and avoid grading-company names or logos in branding"
+    },
+    "safety": {
+      "status": "unknown",
+      "note": "no obvious certificate needed for a plain adult display stand; owner to confirm"
+    }
+  },
+  "economics": {
+    "price": 29.99,
+    "landed_unit_cost": 10.09,
+    "fulfillment_per_order": 6.63,
+    "target_contribution": 0.01
+  },
+  "startup": {
+    "samples": 16.72,
+    "minimum_order": 0,
+    "packaging": 0,
+    "first_shipment": 0,
+    "budget": null
+  },
+  "sources": {
+    "ebay_units": {
+      "source": "",
+      "checked_on": ""
+    },
+    "google_interest": {
+      "source": "Google Trends export, \"card display stand\", United States, past 5 years",
+      "checked_on": "2026-12-21"
+    },
+    "amazon_units": {
+      "source": "",
+      "checked_on": ""
+    },
+    "economics": {
+      "source": "PrintPort3D checkout for six: $10.09 making, $6.63 shipping. Supplier not approved. Price is the planned $29.99",
+      "checked_on": "2026-12-21",
+      "kind": "quote"
+    },
+    "startup": {
+      "source": "One six-stand sample order, PrintPort3D checkout. No stock purchase. Budget not set",
+      "checked_on": "2026-12-21",
+      "kind": "quote"
+    }
+  },
+  "flags": [
+    "Relies on one supplier to pack all six, ship on time and leave its own branding out",
+    "Buyers can also be reached at card shows",
+    "Rivals sell 10-24 basic stands for $7.99-$9.99; the planned price is $29.99 for six",
+    "A similar-looking one-piece stand is already listed at $11.99 plus $6.99 delivery",
+    "Shipping was quoted to one address only; above $10.89 the order loses money at $29.99"
+  ]
+}

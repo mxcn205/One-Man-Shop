@@ -1,0 +1,28 @@
+{
+  "name": "tcg accessory",
+  "product": "Card sorting tray, 6 pockets",
+  "research": "product-research/card-sorting-tray/2026-12-21",
+  "selling_price": 19.99,
+  "gap": null,
+  "options": {
+    "niche": "trading card games (TCG), not card stands",
+    "price": [
+      8.0,
+      19.99
+    ],
+    "max_size": [
+      200.0,
+      200.0,
+      120.0
+    ],
+    "max_grams": null,
+    "material": "PLA",
+    "color": "black",
+    "units": 1,
+    "max_startup": null,
+    "profit": 0.01,
+    "avoid": "card stands, licensed characters, game logos",
+    "gap": "optional",
+    "stop_after": null
+  }
+}

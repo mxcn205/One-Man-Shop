@@ -1,0 +1,28 @@
+{
+  "name": "Graded card display stand",
+  "product": "Graded card display stand",
+  "research": "product-research/graded-card-display-stand/2026-12-21",
+  "selling_price": 29.99,
+  "gap": "sticker-residue",
+  "options": {
+    "niche": "trading card accessories",
+    "price": [
+      15.0,
+      35.0
+    ],
+    "max_size": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "max_grams": 30.0,
+    "material": "PLA",
+    "color": "black",
+    "units": 6,
+    "max_startup": null,
+    "profit": 0.01,
+    "avoid": "",
+    "gap": "required",
+    "stop_after": null
+  }
+}

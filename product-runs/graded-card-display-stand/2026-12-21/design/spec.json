@@ -1,0 +1,240 @@
+{
+  "name": "Card stand with price ticket holder",
+  "material": "PLA",
+  "units_per_order": 6,
+  "references": [
+    {
+      "name": "SCGT98 graded card holder",
+      "url": "https://makerworld.com/en/models/669831-graded-card-holder-display-for-psa-bgs-and-cgc",
+      "evidence": "11.8k downloads, 811 reviews, 4.9 stars on 2026-12-21",
+      "take": "Low front so the card stays visible; a little clearance around the slab",
+      "avoid": "Needs a different version for each grader. Logo decoration. Licence does not allow copying"
+    },
+    {
+      "name": "Oaktree64 stand",
+      "url": "https://makerworld.com/en/models/252398-graded-card-stand-psa",
+      "evidence": "6.8k downloads, 327 reviews, 4.9 stars, 16 g",
+      "take": "Very low material use",
+      "avoid": "PSA only; a reviewer says taller items tip backward"
+    },
+    {
+      "name": "atthejob slab stand",
+      "url": "https://makerworld.com/en/models/565527-graded-trading-sports-card-slab-stand-psa-more",
+      "evidence": "4.3k downloads, 177 reviews, 4.9 stars, 29 g",
+      "take": "One wide slot for every slab; leaning back rest",
+      "avoid": "Heavier than needed. Non-commercial licence"
+    },
+    {
+      "name": "Fomio stand",
+      "url": "https://makerworld.com/en/models/1951700-tcg-card-slab-display-stand-psa-cgc-bgs-etc",
+      "evidence": "1.8k downloads, 5.0 stars; a card show dealer uses 20",
+      "take": "Shows most of the slab",
+      "avoid": "Dealer reports sliding on glass"
+    },
+    {
+      "name": "Reastar 20-pack easel",
+      "url": "https://www.amazon.com/dp/B0CMCSVVYS",
+      "evidence": "Top seller in find-product: 8K+ bought a month, 1,771 reviews, $7.99 for 20",
+      "take": "Sold as a set; small footprint",
+      "avoid": "Cannot compete on price per stand, so it must do something the easel does not"
+    }
+  ],
+  "different_because": "Own outline drawn from scratch. A sloping rail holds a paper price ticket in front of the slab, which none of the references has",
+  "gap_addressed": "sticker-residue",
+  "print_turn": [
+    "y",
+    -90
+  ],
+  "max_size": [
+    50,
+    66,
+    60
+  ],
+  "max_grams": 22,
+  "max_hours": 1.25,
+  "supports_allowed": false,
+  "measure": [
+    {
+      "name": "Slab slot, front to back",
+      "at": [
+        23.3,
+        32.027,
+        15.934
+      ],
+      "along": [
+        0,
+        -0.978,
+        0.208
+      ],
+      "is": "empty",
+      "min": 9.2,
+      "max": 9.8
+    },
+    {
+      "name": "Ticket holder height",
+      "at": [
+        23.3,
+        14.258,
+        10.458
+      ],
+      "along": [
+        0,
+        0.839,
+        0.545
+      ],
+      "is": "empty",
+      "min": 25.9,
+      "max": 26.6
+    },
+    {
+      "name": "Ticket slot thickness",
+      "at": [
+        23.3,
+        4.361,
+        4.031
+      ],
+      "along": [
+        0,
+        -0.545,
+        0.839
+      ],
+      "is": "empty",
+      "min": 0.75,
+      "max": 1.1
+    },
+    {
+      "name": "Ticket slot, top lip",
+      "at": [
+        23.3,
+        24.322,
+        16.993
+      ],
+      "along": [
+        0,
+        -0.545,
+        0.839
+      ],
+      "is": "empty",
+      "min": 0.75,
+      "max": 1.1
+    },
+    {
+      "name": "Ticket face wall",
+      "at": [
+        23.3,
+        14.993,
+        9.326
+      ],
+      "along": [
+        0,
+        -0.545,
+        0.839
+      ],
+      "is": "solid",
+      "min": 1.6
+    },
+    {
+      "name": "Back rest wall",
+      "at": [
+        23.3,
+        42.91,
+        40.202
+      ],
+      "along": [
+        0,
+        -0.978,
+        0.208
+      ],
+      "is": "solid",
+      "min": 1.6
+    },
+    {
+      "name": "Front lip wall",
+      "at": [
+        23.3,
+        26.549,
+        17.098
+      ],
+      "along": [
+        0,
+        -0.978,
+        0.208
+      ],
+      "is": "solid",
+      "min": 1.6
+    }
+  ],
+  "fits": [
+    {
+      "name": "PSA slab",
+      "size": [
+        81,
+        6.9,
+        136
+      ],
+      "at": [
+        23,
+        35.792,
+        11.044
+      ],
+      "tilt": 12,
+      "grams": 60,
+      "min_tip_angle": 12
+    },
+    {
+      "name": "BGS slab",
+      "size": [
+        83,
+        8.5,
+        131
+      ],
+      "at": [
+        23,
+        35.792,
+        11.044
+      ],
+      "tilt": 12,
+      "grams": 60,
+      "min_tip_angle": 12
+    },
+    {
+      "name": "CGC slab",
+      "size": [
+        80.3,
+        7.5,
+        135
+      ],
+      "at": [
+        23,
+        35.792,
+        11.044
+      ],
+      "tilt": 12,
+      "grams": 60,
+      "min_tip_angle": 12
+    },
+    {
+      "name": "SGC slab",
+      "size": [
+        86.3,
+        8.5,
+        138.5
+      ],
+      "at": [
+        23,
+        35.792,
+        11.044
+      ],
+      "tilt": 12,
+      "grams": 60,
+      "min_tip_angle": 12
+    }
+  ],
+  "assumptions": [
+    "Slab sizes come from third-party measurements, not a real slab in hand",
+    "Slab weight assumed 60 g, which is on the heavy side",
+    "Ticket is a business card cut into quarters: 44.5 x 25.4 mm, up to 0.5 mm thick",
+    "No physical print has been tested",
+    "Extra-thick slabs over 9.4 mm (memorabilia cards) do not fit"
+  ]
+}

@@ -60,7 +60,7 @@ python3 .claude/skills/find-manufacturer/scripts/estimate.py part.stl --units 6 
 
 It slices the file on this Mac with Bambu Studio and applies the published rates in `rates.json`. Nothing is uploaded. It adds estimates as `claimed` and never replaces a real quote. The part is priced in the position it has in the file. Supports are added where the slicer says they are needed.
 
-- Use `--material` for PETG, PETG-CF, ABS, ASA, TPU or OPM. Outside PLA, only Slant 3D has been checked against real prices.
+- Use `--material` for PETG, PETG-CF, ABS, ASA, TPU or OPM. `calibration/` shows which materials were checked at each supplier.
 - To check or tune a supplier, price the plain shapes in `calibration/` on its site, never the owner's design. Predict first, then compare. PrintPort3D's results are in `calibration/printport3d.json`.
 - `estimate.py --formulas` prints every formula with its current rates. The rates are in `rates.json`, the math in `scripts/estimate.py`, and the quotes behind them in `calibration/`.
 - PrintPort3D's website prices every plastic from a PLA slice and only measures the real plastic inside an order, so its other plastics are shown as a wide range.
@@ -70,6 +70,18 @@ It slices the file on this Mac with Bambu Studio and applies the published rates
 - When a real quote arrives, compare it with the estimate. If it falls outside the range, find out why before trusting either.
 - Suppliers without published rates need their website or a message. Uploading the design needs the owner's permission.
 - For other materials and factories there is usually no public formula, so go to the next step.
+
+### 5b. Choose from a finished design
+For a design made with `design-product`, one command prices it everywhere and chooses:
+
+```bash
+python3 .claude/skills/find-manufacturer/scripts/choose.py product-runs/<run>/design --max-cost 20.98 --facts supplier-research/<earlier product>/<date>
+```
+
+It refuses a design that has not passed its check. It drops suppliers that break a rule or the cost limit, then takes the lowest delivered cost at the high end of each price. Prices within 5% count as a tie, which a real quote and then better evidence win. `--facts` carries over reviews, speed and terms, never prices. The result, with a backup, is saved in `manufacturer.json`.
+
+- First search for suppliers not yet in `rates.json` (step 3). Add any that publish prices, and list the rest as needing a quote.
+- Always call the choice **provisional**. It rests on estimates until a real quote and a sample confirm it.
 
 ### 6. Request matching quotes
 Only for the best two or three after estimating. Do the lookup yourself where the site and the owner allow it. Otherwise draft the message in [references/quote-request.md](references/quote-request.md). Show it to the owner and send only after they approve the text and recipient, or let them send it. Every supplier gets the same questions.
@@ -100,6 +112,7 @@ Weights and cut-offs are in `settings.json`. Change them only with the owner's a
 ```bash
 python3 .claude/skills/find-manufacturer/scripts/test_compare.py
 python3 .claude/skills/find-manufacturer/scripts/test_estimate.py
+python3 .claude/skills/find-manufacturer/scripts/test_choose.py
 ```
 
 The scoring maths comes from `find-product/scripts/score.py`, so keep both skills together.

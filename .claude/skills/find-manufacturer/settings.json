@@ -14,5 +14,6 @@
   "min_coverage": 0.60,
   "high_coverage": 0.85,
   "worth_sampling_score": 50,
+  "tie_margin": 0.05,
   "stale_days": 30
 }

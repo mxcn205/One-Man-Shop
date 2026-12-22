@@ -1,0 +1,228 @@
+{
+  "passed": true,
+  "fingerprint": "47385429306c5613cb0cbc64b73b9513cfa40c8dac8b26aba1bc1c1c2233d159",
+  "checks": [
+    {
+      "check": "References with evidence",
+      "ok": true,
+      "wanted": "at least 3",
+      "measured": "5"
+    },
+    {
+      "check": "Says how it differs",
+      "ok": true,
+      "wanted": "filled in",
+      "measured": "yes"
+    },
+    {
+      "check": "part.stl is closed",
+      "ok": true,
+      "wanted": "no gaps",
+      "measured": "closed"
+    },
+    {
+      "check": "part.stl is one piece",
+      "ok": true,
+      "wanted": "1",
+      "measured": "1"
+    },
+    {
+      "check": "print.stl is closed",
+      "ok": true,
+      "wanted": "no gaps",
+      "measured": "closed"
+    },
+    {
+      "check": "print.stl is one piece",
+      "ok": true,
+      "wanted": "1",
+      "measured": "1"
+    },
+    {
+      "check": "Print file matches the part",
+      "ok": true,
+      "wanted": "same shape",
+      "measured": "same"
+    },
+    {
+      "check": "Size x",
+      "ok": true,
+      "wanted": "up to 50 mm",
+      "measured": "46.0 mm"
+    },
+    {
+      "check": "Size y",
+      "ok": true,
+      "wanted": "up to 66 mm",
+      "measured": "66.0 mm"
+    },
+    {
+      "check": "Size z",
+      "ok": true,
+      "wanted": "up to 60 mm",
+      "measured": "50.9 mm"
+    },
+    {
+      "check": "Fits a 256 mm printer",
+      "ok": true,
+      "wanted": "up to 250 mm",
+      "measured": "66 mm"
+    },
+    {
+      "check": "Slab slot, front to back",
+      "ok": true,
+      "wanted": "empty, 9.2 to 9.8 mm",
+      "measured": "empty, 9.40 mm"
+    },
+    {
+      "check": "Ticket holder height",
+      "ok": true,
+      "wanted": "empty, 25.9 to 26.6 mm",
+      "measured": "empty, 26.20 mm"
+    },
+    {
+      "check": "Ticket slot thickness",
+      "ok": true,
+      "wanted": "empty, 0.75 to 1.1 mm",
+      "measured": "empty, 0.90 mm"
+    },
+    {
+      "check": "Ticket slot, top lip",
+      "ok": true,
+      "wanted": "empty, 0.75 to 1.1 mm",
+      "measured": "empty, 0.90 mm"
+    },
+    {
+      "check": "Ticket face wall",
+      "ok": true,
+      "wanted": "solid, 1.6 to any mm",
+      "measured": "solid, 1.80 mm"
+    },
+    {
+      "check": "Back rest wall",
+      "ok": true,
+      "wanted": "solid, 1.6 to any mm",
+      "measured": "solid, 1.80 mm"
+    },
+    {
+      "check": "Front lip wall",
+      "ok": true,
+      "wanted": "solid, 1.6 to any mm",
+      "measured": "solid, 1.93 mm"
+    },
+    {
+      "check": "PSA slab fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "PSA slab rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "PSA slab rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "PSA slab stays upright",
+      "ok": true,
+      "wanted": "at least 12 degrees",
+      "measured": "19.6 degrees (backward)"
+    },
+    {
+      "check": "BGS slab fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "BGS slab rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "BGS slab rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "BGS slab stays upright",
+      "ok": true,
+      "wanted": "at least 12 degrees",
+      "measured": "21.0 degrees (backward)"
+    },
+    {
+      "check": "CGC slab fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "CGC slab rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "CGC slab rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "CGC slab stays upright",
+      "ok": true,
+      "wanted": "at least 12 degrees",
+      "measured": "20.0 degrees (backward)"
+    },
+    {
+      "check": "SGC slab fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "SGC slab rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "SGC slab rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "SGC slab stays upright",
+      "ok": true,
+      "wanted": "at least 12 degrees",
+      "measured": "19.6 degrees (backward)"
+    },
+    {
+      "check": "Weight",
+      "ok": true,
+      "wanted": "up to 22 g",
+      "measured": "19.9 g"
+    },
+    {
+      "check": "Print time",
+      "ok": true,
+      "wanted": "up to 1.25 h",
+      "measured": "0.59 h"
+    },
+    {
+      "check": "Supports",
+      "ok": true,
+      "wanted": "none",
+      "measured": "none"
+    }
+  ]
+}

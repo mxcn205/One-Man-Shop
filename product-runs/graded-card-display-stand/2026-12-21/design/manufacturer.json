@@ -1,0 +1,59 @@
+{
+  "design": "Card stand with price ticket holder",
+  "design_fingerprint": "47385429306c5613cb0cbc64b73b9513cfa40c8dac8b26aba1bc1c1c2233d159",
+  "date": "2026-12-21",
+  "units": 6,
+  "material": "PLA",
+  "color": "black",
+  "max_cost": 20.98,
+  "chosen": {
+    "supplier": "Slant 3D",
+    "delivered": 19.1,
+    "left_over": 1.88,
+    "price_is": "an estimate",
+    "evidence": 0.15,
+    "to_confirm": [
+      "$19.10 is only a claimed price. Get a written quote",
+      "Monthly fee unknown",
+      "Unbranded packing not confirmed",
+      "Business not checked yet"
+    ]
+  },
+  "backup": {
+    "supplier": "Printie",
+    "delivered": 19.57,
+    "left_over": 1.41,
+    "price_is": "an estimate",
+    "evidence": 0.06,
+    "to_confirm": [
+      "$19.57 is only a claimed price. Get a written quote",
+      "Unbranded packing not confirmed",
+      "Business not checked yet"
+    ]
+  },
+  "others": [
+    {
+      "supplier": "PrintPort3D",
+      "delivered": 20.66,
+      "left_over": 0.32,
+      "price_is": "an estimate",
+      "evidence": 0.21,
+      "to_confirm": [
+        "$20.66 is only a claimed price. Get a written quote",
+        "Unbranded packing not confirmed",
+        "Business not checked yet"
+      ]
+    }
+  ],
+  "ruled_out": [
+    [
+      "X3D Studios",
+      "$26.00 is above the $20.98 limit"
+    ],
+    [
+      "Shop3D",
+      "no price for this order"
+    ]
+  ],
+  "status": "provisional until a real quote and a sample confirm it"
+}

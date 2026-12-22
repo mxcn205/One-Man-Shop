@@ -21,6 +21,8 @@ A script does all scoring. Never estimate a score yourself or adjust its result.
 ### 1. Agree the niche
 Define it narrowly enough that a shopper would see the listings as alternatives: "bamboo drawer dividers", not "home storage". Given only a broad category, suggest 5-10 narrow ideas, label them as unverified ideas, and let the owner choose which to research.
 
+When a `product-runs/` run is under way, keep to the niche, price range, size and other limits in its `run.json`.
+
 On the first run ask for budget, how orders will be fulfilled (Amazon warehouse, own shipping or supplier), and target contribution per order (default $10). Reuse these answers later.
 
 ### 2. Create the files

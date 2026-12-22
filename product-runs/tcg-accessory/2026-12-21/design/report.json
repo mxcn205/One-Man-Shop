@@ -1,0 +1,258 @@
+{
+  "passed": true,
+  "fingerprint": "d427e55314673fb5795d44a2ce454fa264361adf3217927288b2b8931554ef64",
+  "checks": [
+    {
+      "check": "References with evidence",
+      "ok": true,
+      "wanted": "at least 3",
+      "measured": "4"
+    },
+    {
+      "check": "Says how it differs",
+      "ok": true,
+      "wanted": "filled in",
+      "measured": "yes"
+    },
+    {
+      "check": "part.stl is closed",
+      "ok": true,
+      "wanted": "no gaps",
+      "measured": "closed"
+    },
+    {
+      "check": "part.stl is one piece",
+      "ok": true,
+      "wanted": "1",
+      "measured": "1"
+    },
+    {
+      "check": "print.stl is closed",
+      "ok": true,
+      "wanted": "no gaps",
+      "measured": "closed"
+    },
+    {
+      "check": "print.stl is one piece",
+      "ok": true,
+      "wanted": "1",
+      "measured": "1"
+    },
+    {
+      "check": "Print file matches the part",
+      "ok": true,
+      "wanted": "same shape",
+      "measured": "same"
+    },
+    {
+      "check": "Size x",
+      "ok": true,
+      "wanted": "up to 165 mm",
+      "measured": "160.2 mm"
+    },
+    {
+      "check": "Size y",
+      "ok": true,
+      "wanted": "up to 180 mm",
+      "measured": "176.0 mm"
+    },
+    {
+      "check": "Size z",
+      "ok": true,
+      "wanted": "up to 45 mm",
+      "measured": "35.1 mm"
+    },
+    {
+      "check": "Fits a 256 mm printer",
+      "ok": true,
+      "wanted": "up to 250 mm",
+      "measured": "176 mm"
+    },
+    {
+      "check": "Pocket width",
+      "ok": true,
+      "wanted": "empty, 77.5 to 78.5 mm",
+      "measured": "empty, 78.00 mm"
+    },
+    {
+      "check": "Room for a stack, front row",
+      "ok": true,
+      "wanted": "empty, 31.5 to 33 mm",
+      "measured": "empty, 32.31 mm"
+    },
+    {
+      "check": "Room for a stack, back row",
+      "ok": true,
+      "wanted": "empty, 31.5 to 33 mm",
+      "measured": "empty, 32.31 mm"
+    },
+    {
+      "check": "Sloped wall thickness",
+      "ok": true,
+      "wanted": "solid, 1.35 to any mm",
+      "measured": "solid, 1.40 mm"
+    },
+    {
+      "check": "Column wall thickness",
+      "ok": true,
+      "wanted": "solid, 1.35 to any mm",
+      "measured": "solid, 1.40 mm"
+    },
+    {
+      "check": "Floor thickness",
+      "ok": true,
+      "wanted": "solid, 1.15 to any mm",
+      "measured": "solid, 1.20 mm"
+    },
+    {
+      "check": "Finger scoop width",
+      "ok": true,
+      "wanted": "empty, 45 to 47 mm",
+      "measured": "empty, 46.00 mm"
+    },
+    {
+      "check": "Shoulder that backs the card",
+      "ok": true,
+      "wanted": "solid, 16 to any mm",
+      "measured": "solid, 17.00 mm"
+    },
+    {
+      "check": "Raw cards, 90, both back pockets fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "Raw cards, 90, both back pockets rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Raw cards, 90, both back pockets rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Raw cards, 90, both back pockets stays upright",
+      "ok": true,
+      "wanted": "at least 15 degrees",
+      "measured": "43.9 degrees (backward)"
+    },
+    {
+      "check": "Sleeved cards, 45, both back pockets fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "Sleeved cards, 45, both back pockets rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Sleeved cards, 45, both back pockets rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Sleeved cards, 45, both back pockets stays upright",
+      "ok": true,
+      "wanted": "at least 15 degrees",
+      "measured": "45.2 degrees (backward)"
+    },
+    {
+      "check": "Top loaders, 14, both back pockets fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "Top loaders, 14, both back pockets rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Top loaders, 14, both back pockets rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Top loaders, 14, both back pockets stays upright",
+      "ok": true,
+      "wanted": "at least 15 degrees",
+      "measured": "36.8 degrees (backward)"
+    },
+    {
+      "check": "Top loaders in the middle row fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "Top loaders in the middle row rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Top loaders in the middle row rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Top loaders in the middle row stays upright",
+      "ok": true,
+      "wanted": "at least 15 degrees",
+      "measured": "47.1 degrees (sideways)"
+    },
+    {
+      "check": "Top loaders in the front row fits",
+      "ok": true,
+      "wanted": "no overlap",
+      "measured": "0 overlapping points"
+    },
+    {
+      "check": "Top loaders in the front row rests down",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Top loaders in the front row rests back",
+      "ok": true,
+      "wanted": "touching within 0.6 mm",
+      "measured": "touching"
+    },
+    {
+      "check": "Top loaders in the front row stays upright",
+      "ok": true,
+      "wanted": "at least 15 degrees",
+      "measured": "47.1 degrees (sideways)"
+    },
+    {
+      "check": "Weight",
+      "ok": true,
+      "wanted": "up to 65 g",
+      "measured": "60.7 g"
+    },
+    {
+      "check": "Print time",
+      "ok": true,
+      "wanted": "up to 2.0 h",
+      "measured": "1.78 h"
+    },
+    {
+      "check": "Supports",
+      "ok": true,
+      "wanted": "none",
+      "measured": "none"
+    }
+  ]
+}

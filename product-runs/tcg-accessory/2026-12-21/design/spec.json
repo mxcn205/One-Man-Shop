@@ -1,0 +1,264 @@
+{
+  "name": "Card sorting tray, 6 pockets",
+  "material": "PLA",
+  "units_per_order": 1,
+  "references": [
+    {
+      "name": "Crazyglue sorting tray",
+      "url": "https://makerworld.com/en/models/1242643-tcg-card-sorting-tray-pokemon-mtg-etc",
+      "evidence": "4.4k downloads, 220 reviews on 2026-12-21; also sold on Etsy by a shop with exclusive rights",
+      "take": "Tiered rows with every front card visible; plastic cut away behind the cards",
+      "avoid": "Several buyers had to widen it for sleeves. Its shape and stacking lip are not copied"
+    },
+    {
+      "name": "El Gato tray",
+      "url": "https://makerworld.com/en/models/1994555-tray-of-card-sorting",
+      "evidence": "3.9k downloads, 149 reviews; one user runs about 12 daily",
+      "take": "Simple sloped dividers that print without supports",
+      "avoid": "Buyers say the walls are thin and it is narrow for sleeves"
+    },
+    {
+      "name": "Aaron modular tray",
+      "url": "https://makerworld.com/en/models/1347803-modular-card-sorting-tray",
+      "evidence": "2.9k downloads, 100 reviews; used by at least two card shops",
+      "take": "Three rows per column suits shop sorting",
+      "avoid": "Pieces need glue; does not take top loaders"
+    },
+    {
+      "name": "ethanthompson modular tray",
+      "url": "https://makerworld.com/en/models/1115266-modular-card-sorter-trading-card-sorting-tray",
+      "evidence": "1.9k downloads, 62 reviews",
+      "take": "Wide pockets for sleeved cards",
+      "avoid": "Upright front wall makes stacks uneven; a thin sloped wall broke"
+    }
+  ],
+  "different_because": "Own outline drawn from scratch: open finger scoops through every wall, all walls at one slope, one pocket width for raw, sleeved and top-loaded cards, and a rear foot so a full back row does not tip it",
+  "gap_addressed": "",
+  "print_turn": [
+    "x",
+    0
+  ],
+  "max_size": [
+    165,
+    180,
+    45
+  ],
+  "max_grams": 65,
+  "max_hours": 2.0,
+  "supports_allowed": false,
+  "measure": [
+    {
+      "name": "Pocket width",
+      "at": [
+        40.4,
+        28,
+        14
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "min": 77.5,
+      "max": 78.5,
+      "is": "empty"
+    },
+    {
+      "name": "Room for a stack, front row",
+      "at": [
+        8,
+        39.4,
+        20
+      ],
+      "along": [
+        0,
+        0.766,
+        -0.643
+      ],
+      "min": 31.5,
+      "max": 33,
+      "is": "empty"
+    },
+    {
+      "name": "Room for a stack, back row",
+      "at": [
+        8,
+        127.4,
+        20
+      ],
+      "along": [
+        0,
+        0.766,
+        -0.643
+      ],
+      "min": 31.5,
+      "max": 33,
+      "is": "empty"
+    },
+    {
+      "name": "Sloped wall thickness",
+      "at": [
+        8,
+        61.4,
+        20
+      ],
+      "along": [
+        0,
+        0.766,
+        -0.643
+      ],
+      "min": 1.35,
+      "is": "solid"
+    },
+    {
+      "name": "Column wall thickness",
+      "at": [
+        80.1,
+        70,
+        10
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "min": 1.35,
+      "is": "solid"
+    },
+    {
+      "name": "Floor thickness",
+      "at": [
+        8,
+        20,
+        0.6
+      ],
+      "along": [
+        0,
+        0,
+        1
+      ],
+      "min": 1.15,
+      "is": "solid"
+    },
+    {
+      "name": "Finger scoop width",
+      "at": [
+        40.4,
+        61.4,
+        20.05
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "min": 45,
+      "max": 47,
+      "is": "empty"
+    },
+    {
+      "name": "Shoulder that backs the card",
+      "at": [
+        8,
+        61.4,
+        20
+      ],
+      "along": [
+        1,
+        0,
+        0
+      ],
+      "is": "solid",
+      "min": 16
+    }
+  ],
+  "fits": [
+    {
+      "name": "Raw cards, 90, both back pockets",
+      "size": [
+        63.5,
+        27,
+        88.9
+      ],
+      "at": [
+        40.4,
+        132.54999999999998,
+        1.25
+      ],
+      "tilt": 40,
+      "grams": 320,
+      "min_tip_angle": 15
+    },
+    {
+      "name": "Sleeved cards, 45, both back pockets",
+      "size": [
+        69,
+        27,
+        94
+      ],
+      "at": [
+        40.4,
+        132.54999999999998,
+        1.25
+      ],
+      "tilt": 40,
+      "grams": 240,
+      "min_tip_angle": 15
+    },
+    {
+      "name": "Top loaders, 14, both back pockets",
+      "size": [
+        76.2,
+        27,
+        101.6
+      ],
+      "at": [
+        40.4,
+        132.54999999999998,
+        1.25
+      ],
+      "tilt": 40,
+      "grams": 360,
+      "min_tip_angle": 15
+    },
+    {
+      "name": "Top loaders in the middle row",
+      "size": [
+        76.2,
+        27,
+        101.6
+      ],
+      "at": [
+        40.4,
+        88.55,
+        1.25
+      ],
+      "tilt": 40,
+      "grams": 360,
+      "min_tip_angle": 15
+    },
+    {
+      "name": "Top loaders in the front row",
+      "size": [
+        76.2,
+        27,
+        101.6
+      ],
+      "at": [
+        40.4,
+        44.550000000000004,
+        1.25
+      ],
+      "tilt": 40,
+      "grams": 360,
+      "min_tip_angle": 15
+    }
+  ],
+  "assumptions": [
+    "Card 63.5 x 88.9 mm, sleeves up to 69 mm wide, 3 x 4 inch top loader taken as 76.2 x 101.6 x 1.9 mm; none measured by hand",
+    "Stack weights are generous guesses",
+    "Thick top loaders and magnetic cases are not checked",
+    "Buyers report large flat trays lifting at the corners while printing",
+    "No physical print has been tested"
+  ]
+}

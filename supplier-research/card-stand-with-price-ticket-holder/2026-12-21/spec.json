@@ -1,0 +1,14 @@
+{
+  "name": "Card stand with price ticket holder",
+  "fictional": false,
+  "units_per_order": 6,
+  "max_delivered_cost": 20.98,
+  "destination": "",
+  "size_material_finish": "",
+  "packaging": "",
+  "must_be_unbranded": true,
+  "largest_minimum_order": 6,
+  "max_days": null,
+  "expected_orders_per_month": null,
+  "notes": ""
+}

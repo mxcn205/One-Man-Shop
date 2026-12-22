@@ -1,0 +1,62 @@
+{
+  "name": "card sorting tray",
+  "fictional": false,
+  "gates": {
+    "restricted_category": {
+      "status": "unknown",
+      "note": "Not checked"
+    },
+    "ip_rights": {
+      "status": "unknown",
+      "note": "No patent or design search done. Outline is original. Avoid game names and logos"
+    },
+    "safety": {
+      "status": "unknown",
+      "note": "Plain storage tray; avoid marketing it to young children"
+    }
+  },
+  "economics": {
+    "price": 19.99,
+    "landed_unit_cost": 5.56,
+    "fulfillment_per_order": 7.0,
+    "target_contribution": 0.01
+  },
+  "startup": {
+    "samples": 12.56,
+    "minimum_order": 0,
+    "packaging": 0,
+    "first_shipment": 0,
+    "budget": null
+  },
+  "sources": {
+    "ebay_units": {
+      "source": "",
+      "checked_on": ""
+    },
+    "google_interest": {
+      "source": "",
+      "checked_on": ""
+    },
+    "amazon_units": {
+      "source": "",
+      "checked_on": ""
+    },
+    "economics": {
+      "source": "estimate.py for the finished design at Slant 3D, high end of shipping. Price is our own plan",
+      "checked_on": "2026-12-21",
+      "kind": "estimate"
+    },
+    "startup": {
+      "source": "One sample at the same estimated price. No stock purchase",
+      "checked_on": "2026-12-21",
+      "kind": "estimate"
+    }
+  },
+  "flags": [
+    "Demand evidence is free-design downloads, not sales: 4.4k, 3.9k, 2.9k, 2.7k and 1.9k for the five sorting trays seen on MakerWorld on 2026-12-21",
+    "Rival prices seen in search results: $11.14 and $29.99 on Etsy, $17.99 on eBay, $45 for 25 slots. Pages not opened, sizes differ",
+    "Trays that take top loaders are already sold, so that is a feature and not a gap",
+    "A phone card scanner stand had more downloads (32.5k) but was dropped: the Card Slinger page says a patent is pending on that basic design",
+    "No Amazon sales, eBay sales or search trend data for this product"
+  ]
+}

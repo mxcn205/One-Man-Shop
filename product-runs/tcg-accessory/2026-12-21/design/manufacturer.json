@@ -1,0 +1,50 @@
+{
+  "design": "Card sorting tray, 6 pockets",
+  "design_fingerprint": "d427e55314673fb5795d44a2ce454fa264361adf3217927288b2b8931554ef64",
+  "date": "2026-12-21",
+  "units": 1,
+  "material": "PLA",
+  "color": "black",
+  "max_cost": 13.98,
+  "chosen": {
+    "supplier": "Slant 3D",
+    "delivered": 12.56,
+    "left_over": 1.42,
+    "price_is": "an estimate",
+    "evidence": 0.15,
+    "to_confirm": [
+      "$12.56 is only a claimed price. Get a written quote",
+      "Monthly fee unknown",
+      "Unbranded packing not confirmed",
+      "Business not checked yet"
+    ]
+  },
+  "backup": {
+    "supplier": "PrintPort3D",
+    "delivered": 13.89,
+    "left_over": 0.09,
+    "price_is": "an estimate",
+    "evidence": 0.21,
+    "to_confirm": [
+      "$13.89 is only a claimed price. Get a written quote",
+      "Unbranded packing not confirmed",
+      "Business not checked yet"
+    ]
+  },
+  "others": [],
+  "ruled_out": [
+    [
+      "Printie",
+      "$17.82 is above the $13.98 limit"
+    ],
+    [
+      "X3D Studios",
+      "$20.00 is above the $13.98 limit"
+    ],
+    [
+      "Shop3D",
+      "no price for this order"
+    ]
+  ],
+  "status": "provisional until a real quote and a sample confirm it"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Card sorting tray, 6 pockets",
+  "fictional": false,
+  "units_per_order": 1,
+  "max_delivered_cost": 13.98,
+  "destination": "",
+  "size_material_finish": "",
+  "packaging": "",
+  "must_be_unbranded": true,
+  "largest_minimum_order": 1,
+  "max_days": null,
+  "expected_orders_per_month": null,
+  "notes": ""
+}

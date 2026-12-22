@@ -12,6 +12,7 @@ import csv
 import json
 import math
 import re
+import shutil
 import struct
 import subprocess
 import sys
@@ -52,7 +53,7 @@ def read_slice(path):
             'plates': len(plates), 'parts': sum(len(p.findall('object')) for p in plates)}
 
 
-def slice_file(model, copies, supports=True, material='PLA'):
+def slice_file(model, copies, supports=True, material='PLA', keep=None):
     program = APP / 'MacOS/BambuStudio'
     if not program.exists():
         raise DataError('Bambu Studio is not installed. Use --grams and --hours instead')
@@ -71,13 +72,15 @@ def slice_file(model, copies, supports=True, material='PLA'):
                 [str(program), '--debug', '1', '--load-settings', f'{d}/machine.json;{d}/process.json',
                  '--load-filaments', f'{d}/filament.json', '--clone-objects', str(copies), '--arrange', '1',
                  '--slice', '0', '--outputdir', d, '--export-3mf', 'out.3mf', str(model.resolve())],
-                capture_output=True, text=True, timeout=600)
+                capture_output=True, text=True, timeout=600, cwd=d)
         except subprocess.TimeoutExpired:
             raise DataError('The slicer took over 10 minutes and was stopped') from None
         out = Path(d, 'out.3mf')
         if run.returncode or not out.exists():
             raise DataError(f'The slicer could not process this file: {(run.stderr or run.stdout).strip()[-300:]}')
         result = read_slice(out)
+        if keep:
+            shutil.copyfile(out, keep)  # a project that opens in Bambu Studio
     if result['parts'] != copies:
         raise DataError(f'The slicer placed {result["parts"]} of {copies} parts')
     return result
@@ -103,9 +106,9 @@ def measure(path):
     return abs(volume) / 6000, area / 200
 
 
-def slice_order(model, units, supports, material):
+def slice_order(model, units, supports, material, keep=None):
     with ThreadPoolExecutor(3) as pool:
-        one = pool.submit(slice_file, model, 1, supports, material)
+        one = pool.submit(slice_file, model, 1, supports, material, keep)
         bare = pool.submit(slice_file, model, 1, False, material) if supports else one
         many = pool.submit(slice_file, model, units, supports, material) if units > 1 else one
         each, bare, together = one.result(), bare.result(), many.result()
@@ -212,6 +215,26 @@ def save(folder, prices, rates, units, today):
     return done, kept
 
 
+def price_parts(model, units, rates, material, color, supports, each, together):
+    """Price an order at every supplier that sells this material and color. None means it could not be priced."""
+    offered = lambda r: color in r['colors'].get(material, {}) if 'colors' in r else material in r['per_gram']
+    parts = {material: each}
+    if model and material != 'PLA':
+        wanted = {'PLA'} | {r.get('slice_as', {}).get(material, material) for r in rates['suppliers'].values()}
+        wanted = sorted(wanted - {material})
+        with ThreadPoolExecutor(3) as pool:
+            done = pool.map(lambda m: slice_file(model, 1, supports, m), wanted)
+            parts.update({m: {**each, **s} for m, s in zip(wanted, done)})
+    own = lambda r: parts.get(r.get('slice_as', {}).get(material), each)
+    return {n: price(r, own(r), together, units, rates, material, color, parts.get('PLA'))
+            for n, r in rates['suppliers'].items() if offered(r)}
+
+
+def price_all(model, units, rates, material='PLA', color='black', supports=True):
+    each, together = slice_order(model, units, supports, material)
+    return price_parts(model, units, rates, material, color, supports, each, together), together
+
+
 def formulas(rates):
     """Describe each formula in words, using the live numbers in rates.json."""
     s = rates['suppliers']
@@ -281,17 +304,7 @@ def main():
         else:
             p.error('Give a design file, or both --grams and --hours')
         rates = json.loads((SKILL / 'rates.json').read_text(encoding='utf-8'))
-        offered = lambda r: a.color in r['colors'].get(a.material, {}) if 'colors' in r else a.material in r['per_gram']
-        parts = {a.material: each}
-        if a.model and a.material != 'PLA':
-            wanted = {'PLA'} | {r.get('slice_as', {}).get(a.material, a.material) for r in rates['suppliers'].values()}
-            wanted -= {a.material}
-            with ThreadPoolExecutor(3) as pool:
-                done = pool.map(lambda m: slice_file(a.model, 1, not a.no_supports, m), wanted)
-                parts.update({m: {**each, **s} for m, s in zip(wanted, done)})
-        own = lambda r: parts.get(r.get('slice_as', {}).get(a.material), each)
-        prices = {n: price(r, own(r), together, a.units, rates, a.material, a.color, parts.get('PLA'))
-                  for n, r in rates['suppliers'].items() if offered(r)}
+        prices = price_parts(a.model, a.units, rates, a.material, a.color, not a.no_supports, each, together)
         print(f'{a.units} {a.material} part(s): {together["grams"]:.1f} g, {together["hours"]:.1f} print hours, {together["plates"]} plate(s)\n')
         print('| Supplier | Before shipping | Shipping | Delivered |\n|---|---|---|---|')
         span = lambda lo, hi: f'${lo:.2f}' if abs(lo - hi) < 0.005 else f'${lo:.2f}-${hi:.2f}'
@@ -311,7 +324,7 @@ def main():
             print(f'- {n}: ' + (f'no {a.color} {a.material}. Colors: {", ".join(choices)}' if choices
                                 else f'no {a.material} rate recorded'))
         if a.material != 'PLA':
-            print(f'- {a.material} is checked against real prices at Slant 3D only. Other suppliers are less certain')
+            print(f'- {a.material} prices from PrintPort3D are a wide range, because its site only measures the real plastic inside an order')
         for n, why in rates['quote_only'].items():
             print(f'- {n}: {why}')
         for n, r in rates['suppliers'].items():
